@@ -1,5 +1,11 @@
 [
   {
+    "event_no": "2026112930",
+    "date": "2026-11-29",
+    "title": "제10회 제주특별자치도사이클연맹 회장배 전국도로자전거대회",
+    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026112930"
+  },
+  {
     "event_no": "2026112904",
     "date": "2026-11-29",
     "title": "2026 정읍공동체프리마켓런",
@@ -8,13 +14,13 @@
   {
     "event_no": "2026112903",
     "date": "2026-11-29",
-    "title": "부천수영대회",
+    "title": "2026년 부천시장배 전국 철인3종 장거리 수영대회",
     "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026112903"
   },
   {
     "event_no": "2026112902",
     "date": "2026-11-29",
-    "title": "원주치악마라톤",
+    "title": "2026 원주치악마라톤",
     "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026112902"
   },
   {
@@ -32,7 +38,7 @@
   {
     "event_no": "2026112801",
     "date": "2026-11-28",
-    "title": "2026 스포티비 나이트런",
+    "title": "2026 SPOTV NIGHT RUN",
     "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026112801"
   },
   {
@@ -52,11 +58,5 @@
     "date": "2026-11-22",
     "title": "억새풀마라톤",
     "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=20261122005"
-  },
-  {
-    "event_no": "2026112150",
-    "date": "2026-11-21",
-    "title": "K거상 트레일러닝",
-    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026112150"
   }
 ]
