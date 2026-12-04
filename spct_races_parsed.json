@@ -6,6 +6,12 @@
     "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026120601"
   },
   {
+    "event_no": "2026120520",
+    "date": "2026-12-05",
+    "title": "2026 GOLD RUN RACE",
+    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026120520"
+  },
+  {
     "event_no": "2026120504",
     "date": "2026-12-05",
     "title": "2026 유관순 평화 마라톤 대회",
@@ -20,7 +26,7 @@
   {
     "event_no": "2026120502",
     "date": "2026-12-05",
-    "title": "2026 한강시민마라톤",
+    "title": "제23회 한강시민 마라톤",
     "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026120502"
   },
   {
@@ -52,11 +58,5 @@
     "date": "2026-11-29",
     "title": "2026 원주치악마라톤",
     "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026112902"
-  },
-  {
-    "event_no": "2026112901",
-    "date": "2026-11-29",
-    "title": "제 14회 안중근 평화 마라톤",
-    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026112901"
   }
 ]
