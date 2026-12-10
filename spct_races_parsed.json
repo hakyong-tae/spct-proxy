@@ -1,5 +1,23 @@
 [
   {
+    "event_no": "2026121302",
+    "date": "2026-12-13",
+    "title": "제5회밤섬 마라톤",
+    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026121302"
+  },
+  {
+    "event_no": "2026121301",
+    "date": "2026-12-13",
+    "title": "겨울왕국",
+    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026121301"
+  },
+  {
+    "event_no": "20261213001",
+    "date": "2026-12-13",
+    "title": "2026 시즌마감마라톤",
+    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=20261213001"
+  },
+  {
     "event_no": "2026121202",
     "date": "2026-12-12",
     "title": "2026 성남 손기정 헤리티지런",
@@ -8,7 +26,7 @@
   {
     "event_no": "2026121201",
     "date": "2026-12-12",
-    "title": "제주 웨이브 런 2026 with 제주 해녀 대회",
+    "title": "제주 웨이브 런 2026",
     "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026121201"
   },
   {
@@ -40,23 +58,5 @@
     "date": "2026-12-05",
     "title": "제23회 한강시민 마라톤",
     "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026120502"
-  },
-  {
-    "event_no": "2026120501",
-    "date": "2026-12-05",
-    "title": "2026 Hug Run",
-    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026120501"
-  },
-  {
-    "event_no": "2026112930",
-    "date": "2026-11-29",
-    "title": "제10회 제주특별자치도사이클연맹 회장배 전국도로자전거대회",
-    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026112930"
-  },
-  {
-    "event_no": "2026112904",
-    "date": "2026-11-29",
-    "title": "2026 정읍공동체프리마켓런",
-    "url": "https://time.spct.kr/m1.php?TargetYear=2026&EVENT_NO=2026112904"
   }
 ]
